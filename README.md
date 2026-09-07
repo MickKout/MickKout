@@ -60,7 +60,7 @@ Repository names available upon request for recruiters/employers, and selected r
 - AWS
 - Docker
 - CI/CD
-- Advanced Web3 concepts
+- CS50x: Computer Science
 - Production deployment workflows
 
 ---
