@@ -31,7 +31,7 @@ Currently diving into building real-world full-stack projects involving:
 - REST APIs
 - PostgreSQL
 - Authentication
-- Motoko
+- Python
 
 ### Tools
 - Git & GitHub
