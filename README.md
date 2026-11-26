@@ -2,7 +2,7 @@
 
 # Hi, I'm Michail Koutroumpousis 👋
 
-Full-stack Web Developer focused on building modern, responsive, and user-focused web applications.
+Software Developer focused on building modern, responsive, and user-focused web applications as well as features and scripts.
 
 
 Currently diving into building real-world full-stack projects involving:
@@ -60,7 +60,6 @@ Repository names available upon request for recruiters/employers, and selected r
 - AWS
 - Docker
 - CI/CD
-- CS50x: Computer Science
 - Production deployment workflows
 
 ---
