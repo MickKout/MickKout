@@ -4,7 +4,7 @@
 
 **Software Developer | Full-Stack Development | Computer Science**
 
-I'm a Software Developer with a strong foundation in computer science, having successfully completed **Harvard's CS50: Introduction to Computer Science**.
+I'm a Software Developer with a strong foundation in computer science and web development.
 
 I focus on designing, developing, and building modern, responsive, and user-focused software solutions — from interactive frontend experiences to full-stack web applications and backend systems.
 
