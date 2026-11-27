@@ -117,7 +117,7 @@ I'm particularly interested in full-stack development, backend engineering, soft
 
 ## 📫 Let's Connect
 
-- **Portfolio:** [https://mkoutrou-web-portfolio.carrd.co/](https://mickkout.github.io/NEW-PORTFOLIO/)
+- **Portfolio:** https://mickkout.github.io/NEW-PORTFOLIO/
 - **X:** https://x.com/developer_mike1
 - **Email:** mickout56@yahoo.com
 
