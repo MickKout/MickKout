@@ -102,7 +102,6 @@ Continuously expanding my knowledge and improving my development workflow throug
 - Docker & Containerization
 - CI/CD Pipelines
 - Production Deployment
-- Scalable Application Architecture
 - Software Engineering Best Practices
 
 ---
